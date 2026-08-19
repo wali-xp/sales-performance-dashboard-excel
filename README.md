@@ -261,7 +261,7 @@ The dashboard helps identify:
 Add your dashboard screenshot here:
 
 ```markdown
-![Sales Performance Dashboard](screenshots/sales_dashboard.png)
+![Sales Performance Dashboard](Dashboard.png)
 ```
 
 ---
