@@ -5,6 +5,13 @@ An interactive **Sales Performance Dashboard** created using Microsoft Excel to 
 The project transforms raw sales data into meaningful business insights using **Pivot Tables, Pivot Charts, Slicers, and Excel formulas**.
 
 ---
+## 📷 Dashboard Preview
+
+Here is the interactive Sales Performance Dashboard created using Microsoft Excel.
+
+![Sales Performance Dashboard](Dashboard.png)
+
+--- 
 
 ## 📌 Project Overview
 
