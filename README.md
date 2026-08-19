@@ -261,18 +261,7 @@ The dashboard helps identify:
 * Differences between sales channels.
 * The impact of interactive filtering on business performance.
 
----
-
-## 📷 Dashboard Preview
-
-Add your dashboard screenshot here:
-
-```markdown
-![Sales Performance Dashboard](Dashboard.png)
-```
-
----
-
+--- 
 ## 🚀 How to Use
 
 1. Download the Excel workbook.
